@@ -6,7 +6,7 @@ polished Training Diary entries.
 ```
 raw_transcripts/   →   hindi_cleaned/   →   hindi_summary/   →   english_summary/   →   training_diary/
   video1.srt            video1.md            video1.md             video1.md               video1.md
-  (22,000 words)        (clean text)         (~800 words, HI)      (~800 words, EN)        (~100 words)
+  <!-- (22,000 words)        (clean text)         (~800 words, HI)      (~800 words, EN)        (~100 words) -->
 ```
 
 ---

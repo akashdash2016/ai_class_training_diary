@@ -1,0 +1,8 @@
+# Core dependency — for HTTP calls to Ollama and cloud APIs
+requests>=2.31.0
+
+# Optional: needed only if you use the Gemini provider
+# google-generativeai>=0.7.0
+
+# Optional: if you prefer the official OpenAI SDK over raw requests
+# openai>=1.30.0

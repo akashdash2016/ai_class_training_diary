@@ -1,0 +1,182 @@
+12:05:26  INFO      ────────────────────────────────────────────────────────────
+12:05:26  INFO        AI TRAINING DIARY PIPELINE — START
+12:05:26  INFO      ────────────────────────────────────────────────────────────
+12:05:26  INFO        Provider : ollama  |  Model: llama3.2:latest
+12:05:26  INFO        Skip existing: True
+12:05:26  INFO        Single-file mode: video1.srt
+12:05:26  INFO      
+  Loading AI provider: ollama…
+12:05:26  INFO        Provider ready.
+
+12:05:26  INFO      ────────────────────────────────────────────────────────────
+12:05:26  INFO        STAGE 1 — SRT → Hindi Cleaned Markdown
+12:05:26  INFO      ────────────────────────────────────────────────────────────
+12:05:26  INFO          ⏭  Skipping (exists): video1.md
+12:05:26  INFO      Stage 1 complete. 1 files processed.
+
+12:05:26  INFO      ────────────────────────────────────────────────────────────
+12:05:26  INFO        STAGE 2 — Hindi Cleaned → Hindi Summary (~800 words)
+12:05:26  INFO      ────────────────────────────────────────────────────────────
+12:05:26  INFO          ⏭  Skipping (exists): video1.md
+12:05:26  INFO      Stage 2 complete. 1 files processed.
+
+12:05:26  INFO      ────────────────────────────────────────────────────────────
+12:05:26  INFO        STAGE 3 — Hindi Summary → English Summary (~800 words)
+12:05:26  INFO      ────────────────────────────────────────────────────────────
+12:05:26  INFO          ⏭  Skipping (exists): video1.md
+12:05:26  INFO      Stage 3 complete. 1 files processed.
+
+12:05:26  INFO      ────────────────────────────────────────────────────────────
+12:05:26  INFO        STAGE 4 — English Summary → Training Diary (~100 words)
+12:05:26  INFO      ────────────────────────────────────────────────────────────
+12:05:26  INFO          ⏭  Skipping (exists): video1.md
+12:05:26  INFO      Stage 4 complete. 1 files processed.
+
+12:05:26  INFO      ────────────────────────────────────────────────────────────
+12:05:26  INFO        PIPELINE COMPLETE  ⏱  0.0 min
+12:05:26  INFO      ────────────────────────────────────────────────────────────
+12:05:26  INFO      
+  Output file counts:
+12:05:26  INFO          hindi_cleaned          2 .md files
+12:05:26  INFO          hindi_summary          1 .md files
+12:05:26  INFO          english_summary        1 .md files
+12:05:26  INFO          training_diary         1 .md files
+12:05:55  INFO      ────────────────────────────────────────────────────────────
+12:05:55  INFO        AI TRAINING DIARY PIPELINE — START
+12:05:55  INFO      ────────────────────────────────────────────────────────────
+12:05:55  INFO        Provider : ollama  |  Model: llama3.2:latest
+12:05:55  INFO        Skip existing: True
+12:05:55  INFO        Single-file mode: video1.srt
+12:05:55  INFO      
+  Loading AI provider: ollama…
+12:05:55  INFO        Provider ready.
+
+12:05:55  INFO      ────────────────────────────────────────────────────────────
+12:05:55  INFO        STAGE 1 — SRT → Hindi Cleaned Markdown
+12:05:55  INFO      ────────────────────────────────────────────────────────────
+12:05:55  INFO        ✂  Cleaning: video1.srt
+12:05:55  INFO           → video1.md
+12:05:55  INFO      Stage 1 complete. 1 files processed.
+
+12:05:55  INFO      ────────────────────────────────────────────────────────────
+12:05:55  INFO        STAGE 2 — Hindi Cleaned → Hindi Summary (~800 words)
+12:05:55  INFO      ────────────────────────────────────────────────────────────
+12:05:55  INFO          ⏭  Skipping (exists): video1.md
+12:05:55  INFO      Stage 2 complete. 1 files processed.
+
+12:05:55  INFO      ────────────────────────────────────────────────────────────
+12:05:55  INFO        STAGE 3 — Hindi Summary → English Summary (~800 words)
+12:05:55  INFO      ────────────────────────────────────────────────────────────
+12:05:55  INFO          ⏭  Skipping (exists): video1.md
+12:05:55  INFO      Stage 3 complete. 1 files processed.
+
+12:05:55  INFO      ────────────────────────────────────────────────────────────
+12:05:55  INFO        STAGE 4 — English Summary → Training Diary (~100 words)
+12:05:55  INFO      ────────────────────────────────────────────────────────────
+12:05:55  INFO          ⏭  Skipping (exists): video1.md
+12:05:55  INFO      Stage 4 complete. 1 files processed.
+
+12:05:55  INFO      ────────────────────────────────────────────────────────────
+12:05:55  INFO        PIPELINE COMPLETE  ⏱  0.0 min
+12:05:55  INFO      ────────────────────────────────────────────────────────────
+12:05:55  INFO      
+  Output file counts:
+12:05:55  INFO          hindi_cleaned          1 .md files
+12:05:55  INFO          hindi_summary          1 .md files
+12:05:55  INFO          english_summary        1 .md files
+12:05:55  INFO          training_diary         1 .md files
+12:06:37  INFO      ────────────────────────────────────────────────────────────
+12:06:37  INFO        AI TRAINING DIARY PIPELINE — START
+12:06:37  INFO      ────────────────────────────────────────────────────────────
+12:06:37  INFO        Provider : ollama  |  Model: llama3.2:latest
+12:06:37  INFO        Skip existing: True
+12:06:37  INFO        Found 12 SRT files in /Users/akashdash/Code/Projects/ai_training_diary/captions/raw_transcripts
+12:06:37  INFO      
+  Loading AI provider: ollama…
+12:06:37  INFO        Provider ready.
+
+12:06:37  INFO      ────────────────────────────────────────────────────────────
+12:06:37  INFO        STAGE 1 — SRT → Hindi Cleaned Markdown
+12:06:37  INFO      ────────────────────────────────────────────────────────────
+12:06:37  INFO        ✂  Cleaning: video1.srt
+12:06:37  INFO           → video1.md
+12:06:37  INFO        ✂  Cleaning: video10.srt
+12:06:37  INFO           → video10.md
+12:06:37  INFO        ✂  Cleaning: video11.srt
+12:06:37  INFO           → video11.md
+12:06:37  INFO        ✂  Cleaning: video12.srt
+12:06:37  INFO           → video12.md
+12:06:37  INFO        ✂  Cleaning: video2.srt
+12:06:37  INFO           → video2.md
+12:06:37  INFO        ✂  Cleaning: video3.srt
+12:06:37  INFO           → video3.md
+12:06:37  INFO        ✂  Cleaning: video4.srt
+12:06:37  INFO           → video4.md
+12:06:37  INFO        ✂  Cleaning: video5.srt
+12:06:37  INFO           → video5.md
+12:06:37  INFO        ✂  Cleaning: video6.srt
+12:06:37  INFO           → video6.md
+12:06:37  INFO        ✂  Cleaning: video7.srt
+12:06:37  INFO           → video7.md
+12:06:37  INFO        ✂  Cleaning: video8.srt
+12:06:37  INFO           → video8.md
+12:06:37  INFO        ✂  Cleaning: video9.srt
+12:06:37  INFO           → video9.md
+12:06:37  INFO      Stage 1 complete. 12 files processed.
+
+12:06:37  INFO      ────────────────────────────────────────────────────────────
+12:06:37  INFO        STAGE 2 — Hindi Cleaned → Hindi Summary (~800 words)
+12:06:37  INFO      ────────────────────────────────────────────────────────────
+12:06:37  INFO        🤖 [1/12] Summarizing (Hindi): video1.md
+12:06:37  INFO        Text split into 2 chunks for processing…
+12:06:37  INFO        Processing chunk 1/2…
+12:09:40  INFO        Processing chunk 2/2…
+12:12:49  INFO           → video1.md
+12:12:51  INFO        🤖 [2/12] Summarizing (Hindi): video10.md
+12:12:51  INFO        Text split into 2 chunks for processing…
+12:12:51  INFO        Processing chunk 1/2…
+12:16:27  INFO        Processing chunk 2/2…
+12:21:27  WARNING   Timeout on attempt 1, retrying in 10s…
+12:23:05  INFO           → video10.md
+12:23:07  INFO        🤖 [3/12] Summarizing (Hindi): video11.md
+12:26:37  INFO           → video11.md
+12:26:39  INFO        🤖 [4/12] Summarizing (Hindi): video12.md
+12:26:39  INFO        Text split into 2 chunks for processing…
+12:26:39  INFO        Processing chunk 1/2…
+12:29:49  INFO        Processing chunk 2/2…
+12:34:03  INFO      ────────────────────────────────────────────────────────────
+12:34:03  INFO        AI TRAINING DIARY PIPELINE — START
+12:34:03  INFO      ────────────────────────────────────────────────────────────
+12:34:03  INFO        Provider : ollama  |  Model: llama3.2:latest
+12:34:03  INFO        Skip existing: True
+12:34:03  INFO        Found 12 SRT files in /Users/akashdash/Code/Projects/ai_training_diary/captions/raw_transcripts
+12:34:03  INFO      
+  Loading AI provider: ollama…
+12:34:03  INFO        Provider ready.
+
+12:34:03  INFO      ────────────────────────────────────────────────────────────
+12:34:03  INFO        STAGE 1 — SRT → Hindi Cleaned Markdown
+12:34:03  INFO      ────────────────────────────────────────────────────────────
+12:34:03  INFO          ⏭  Skipping (exists): video1.md
+12:34:03  INFO          ⏭  Skipping (exists): video10.md
+12:34:03  INFO          ⏭  Skipping (exists): video11.md
+12:34:03  INFO          ⏭  Skipping (exists): video12.md
+12:34:03  INFO          ⏭  Skipping (exists): video2.md
+12:34:03  INFO          ⏭  Skipping (exists): video3.md
+12:34:03  INFO          ⏭  Skipping (exists): video4.md
+12:34:03  INFO          ⏭  Skipping (exists): video5.md
+12:34:03  INFO          ⏭  Skipping (exists): video6.md
+12:34:03  INFO          ⏭  Skipping (exists): video7.md
+12:34:03  INFO          ⏭  Skipping (exists): video8.md
+12:34:03  INFO          ⏭  Skipping (exists): video9.md
+12:34:03  INFO      Stage 1 complete. 12 files processed.
+
+12:34:03  INFO      ────────────────────────────────────────────────────────────
+12:34:03  INFO        STAGE 2 — Hindi Cleaned → Hindi Summary (~800 words)
+12:34:03  INFO      ────────────────────────────────────────────────────────────
+12:34:03  INFO          ⏭  Skipping (exists): video1.md
+12:34:03  INFO          ⏭  Skipping (exists): video10.md
+12:34:03  INFO          ⏭  Skipping (exists): video11.md
+12:34:03  INFO        🤖 [4/12] Summarizing (Hindi): video12.md
+12:34:03  INFO        Text split into 2 chunks for processing…
+12:34:03  INFO        Processing chunk 1/2…
