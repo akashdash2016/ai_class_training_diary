@@ -1,0 +1,3 @@
+# Video8 — Training Diary
+
+Today I dove into Google AI Studio, and it is a game-changer. The most important takeaway was the Build feature, which allows me to create full Android and web apps just by drafting detailed prompts. I loved exploring Gemini 1.5 Flash and Pro, and learning how to tweak temperature settings to control creativity. Seeing classmates build everything from medicine reminders to n8n sales agents was incredibly motivating. I also learned some vital troubleshooting for Ollama and USB debugging. I am feeling empowered to stop just chatting with AI and start building actual, functional tools for the real world.

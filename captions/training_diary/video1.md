@@ -1,0 +1,3 @@
+# Video1 — Training Diary
+
+Today I dove deep into the foundations of AI, from neural networks to the cutting edge of Agentic AI. I finally grasped how backpropagation optimizes weights to reduce error, and how Transformers enable LLMs to process language so efficiently. Learning about tokenization and embeddings helped me understand how machines actually "see" text. However, the most exciting takeaway was Agentic AI. The shift from passive chatbots to autonomous agents that execute goals in robotics and finance is a game-changer. I feel motivated to explore how these active agents will redefine problem-solving across different industries. Onward to more learning!

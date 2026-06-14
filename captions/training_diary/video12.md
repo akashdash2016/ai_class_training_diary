@@ -1,0 +1,3 @@
+# Video12 — Training Diary
+
+Today I dove into a comprehensive session on Machine Learning and Deep Learning. Beyond the algorithms, the biggest eye-opener was the concept of scalability. I realized that a model working on my laptop is useless if it cannot handle thousands of users in production. I also reflected on whether to pursue a group or individual perspective for my career growth. Integrating APIs and databases is clearly essential for real-world deployment. Moving forward, I will balance my technical study with soft skills and marketing to become a well-rounded professional. I feel motivated to turn this theory into a tangible project.

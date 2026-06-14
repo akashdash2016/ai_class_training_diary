@@ -1,0 +1,3 @@
+# Video10 — Training Diary
+
+Today I dove deep into the modern AI landscape, moving from the basics of neural networks to the complexity of Large Language Models. The most critical takeaway for me was the Transformer architecture and its attention mechanism, which truly unlocks how machines understand context. I also explored practical tools like RAG and fine-tuning to make models more accurate. Beyond the math, I realized that the real secret to success is problem-solving and hands-on building. Integrating these models via APIs into Python and web projects is where the theory becomes real. I am feeling motivated to start building!

@@ -1,0 +1,3 @@
+# Video7 — Training Diary
+
+Today I shifted my focus from theory to practical problem solving. The most important concept I mastered was Agentic AI, specifically the transition from simple prompting to complex context engineering. I learned how AI agents can autonomously execute multi-step tasks, though keeping a human in the loop remains critical to prevent hallucinations. I also explored running Local LLMs via Ollama and LM Studio to ensure data privacy and eliminate API costs. Integrating these with n8n and Python for automation felt empowering. I am excited to start building my own tools and moving toward full creative control.

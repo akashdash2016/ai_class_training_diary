@@ -1,0 +1,3 @@
+# Video11 — Training Diary
+
+Today I dove deep into the development of AI Agents during our internship session. It was inspiring to see how we are moving from simple prompts to autonomous systems. The most critical concept I grasped was the implementation of reasoning loops, which allow agents to plan, iterate, and self-correct. I also explored integrating RAG to reduce hallucinations and managing memory for better consistency. Learning about common pitfalls, like infinite loops and token costs, was a real eye-opener. I feel motivated to transition from theory to practice, building a functional agent that can actually solve complex, real-world tasks.

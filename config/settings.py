@@ -38,7 +38,7 @@ TRAINING_DIARY     = CAPTIONS_DIR / "training_diary"
 AI_CONFIG = {
     # ── PRIMARY: Local Ollama ────────────────────────────────
     "provider": "ollama",
-    "model":    "llama3.2:latest",      # or "llama3.1:70b", "mistral", "gemma2"
+    "model":    "gemma4:31b-cloud",      # or "llama3.1:70b", "mistral", "gemma2"
     "base_url": "http://localhost:11434",
 
     # ── OPTION 2: Groq (uncomment + fill api_key to use) ────

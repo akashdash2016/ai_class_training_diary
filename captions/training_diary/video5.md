@@ -1,0 +1,3 @@
+# Video5 — Training Diary
+
+Today I dove deep into the world of AI Agents and automation using n8n. I learned how to connect LLMs like Gemini and Groq with external tools to create functional workflows. The most important concept I mastered was the architecture of an AI Agent, which requires a chat model, memory, and tools to operate effectively. Building a meeting scheduler bot was a highlight, as it taught me how to parse natural language into machine-readable data for Google Calendar. It is exciting to see how agentic workflows transform simple bots into powerful assistants. I feel much more confident managing APIs now.

@@ -1,0 +1,3 @@
+# Video6 — Training Diary
+
+Today I dove deep into building AI Agents using n8n, and it was a total eye-opener. The most important concept I mastered was the architecture of an AI Agent, specifically integrating memory and external tools to move beyond simple chatbots. I loved learning how to connect LLMs with Google Sheets and the QuickChart API to create a functional AI Business Analyst. I also realized the critical importance of setting API spending caps to avoid costly mistakes. It is exciting to see how combining Docker, APIs, and prompt engineering can turn raw data into actionable business insights. I feel much more capable now.

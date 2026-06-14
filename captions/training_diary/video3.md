@@ -1,0 +1,3 @@
+# Video3 — Training Diary
+
+Today I dove into the world of Agentic AI, and it is a total game-changer. I realized that the future isn't just about chatbots, but about autonomous agents that can plan and execute complex goals. The most important concept I mastered was the shift from single agents to multi-agent systems, essentially turning AI into a digital employee. I also got my hands dirty with Docker and n8n, navigating the tricky OAuth process to connect Google APIs. Building a dynamic workflow that triggers emails from a Google Sheet felt like a huge win. I am officially hooked on automation!

@@ -1,0 +1,3 @@
+# Video4 — Training Diary
+
+Today I moved beyond simple local setups to public hosting using n8n, Docker, and ngrok. It was a bit challenging to configure environment variables and handle Google Cloud credentials, but seeing my workflow go live was rewarding. The most important concept I mastered was the transition from rule-based automation to Agentic AI. Instead of just following a script, I am now building systems where LLMs can dynamically generate responses and trigger multi-channel notifications. I feel motivated to bridge the gap between theory and practice. Next, I will dive into Telegram Bots and GitHub to further my agentic journey.

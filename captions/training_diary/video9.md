@@ -1,0 +1,3 @@
+# Video9 — Training Diary
+
+Today I dove deep into the AI/ML deployment ecosystem, and it feels like the pieces are finally clicking. I learned how to move from brainstorming with Gemini to hosting live projects on Vercel. The most critical skill I mastered today was Version Control using GitHub. Understanding the flow of commits, pushes, and branching is a game-changer for keeping my code organized and collaborative. I also explored RAG and AI agents, which opened my eyes to advanced LLM capabilities. I must remember to never push API keys publicly! I am feeling motivated to build my first n8n workflow now.
