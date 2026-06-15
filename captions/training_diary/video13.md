@@ -1,0 +1,3 @@
+# Video13 — Training Diary
+
+Today I mapped out the final stretch of my AI/ML journey. With 70% of the course done, I am now diving into the critical bridge between basic coding and advanced implementation. I spent time mastering Python fundamentals, from dynamic typing and operators to the logic of loops and functions. The most important takeaway was the necessity of type casting and proper indentation to avoid runtime errors. Setting up VS Code and Colab felt like a great start. I am genuinely excited to move toward RAG and LLM fine-tuning soon. Now, it is time to tackle the practice assignments!

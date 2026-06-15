@@ -1,0 +1,3 @@
+# Video14 — Training Diary
+
+Today I focused on mastering Python debugging and took my first steps into Machine Learning. I spent a lot of time learning how to identify and resolve common errors, from Syntax and Indentation to those tricky Key and Index errors. The most important takeaway for me was Exception Handling; using try-except blocks is a game-changer for preventing crashes. I also got a glimpse of Linear Regression using Scikit-Learn and learned about MSE and R2 scores. I am feeling motivated, especially knowing that I will eventually build RAG systems. It is a challenging journey, but I am getting there!

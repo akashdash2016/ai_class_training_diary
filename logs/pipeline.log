@@ -326,3 +326,90 @@
 13:18:44  INFO          hindi_summary         12 .md files
 13:18:44  INFO          english_summary       12 .md files
 13:18:44  INFO          training_diary        12 .md files
+21:16:24  INFO      ────────────────────────────────────────────────────────────
+21:16:24  INFO        AI TRAINING DIARY PIPELINE — START
+21:16:24  INFO      ────────────────────────────────────────────────────────────
+21:16:24  INFO        Provider : ollama  |  Model: gemma4:31b-cloud
+21:16:24  INFO        Skip existing: True
+21:16:24  INFO        Found 12 SRT files in /Users/akashdash/Code/Projects/ai_training_diary/captions/raw_transcripts
+21:16:24  INFO      
+  Loading AI provider: ollama…
+21:16:24  INFO        Provider ready.
+
+21:16:24  INFO      ────────────────────────────────────────────────────────────
+21:16:24  INFO        STAGE 1 — SRT → Hindi Cleaned Markdown
+21:16:24  INFO      ────────────────────────────────────────────────────────────
+21:16:24  INFO          ⏭  Skipping (exists): video1.md
+21:16:24  INFO          ⏭  Skipping (exists): video10.md
+21:16:24  INFO          ⏭  Skipping (exists): video11.md
+21:16:24  INFO          ⏭  Skipping (exists): video12.md
+21:16:24  INFO          ⏭  Skipping (exists): video2.md
+21:16:24  INFO          ⏭  Skipping (exists): video3.md
+21:16:24  INFO          ⏭  Skipping (exists): video4.md
+21:16:24  INFO          ⏭  Skipping (exists): video5.md
+21:16:24  INFO          ⏭  Skipping (exists): video6.md
+21:16:24  INFO          ⏭  Skipping (exists): video7.md
+21:16:24  INFO          ⏭  Skipping (exists): video8.md
+21:16:24  INFO          ⏭  Skipping (exists): video9.md
+21:16:24  INFO      Stage 1 complete. 12 files processed.
+
+21:16:24  INFO      ────────────────────────────────────────────────────────────
+21:16:24  INFO        STAGE 2 — Hindi Cleaned → Hindi Summary (~800 words)
+21:16:24  INFO      ────────────────────────────────────────────────────────────
+21:16:24  INFO          ⏭  Skipping (exists): video1.md
+21:16:24  INFO          ⏭  Skipping (exists): video10.md
+21:16:24  INFO          ⏭  Skipping (exists): video11.md
+21:16:24  INFO          ⏭  Skipping (exists): video12.md
+21:16:24  INFO          ⏭  Skipping (exists): video2.md
+21:16:24  INFO          ⏭  Skipping (exists): video3.md
+21:16:24  INFO          ⏭  Skipping (exists): video4.md
+21:16:24  INFO          ⏭  Skipping (exists): video5.md
+21:16:24  INFO          ⏭  Skipping (exists): video6.md
+21:16:24  INFO          ⏭  Skipping (exists): video7.md
+21:16:24  INFO          ⏭  Skipping (exists): video8.md
+21:16:24  INFO          ⏭  Skipping (exists): video9.md
+21:16:24  INFO      Stage 2 complete. 12 files processed.
+
+21:16:24  INFO      ────────────────────────────────────────────────────────────
+21:16:24  INFO        STAGE 3 — Hindi Summary → English Summary (~800 words)
+21:16:24  INFO      ────────────────────────────────────────────────────────────
+21:16:24  INFO          ⏭  Skipping (exists): video1.md
+21:16:24  INFO          ⏭  Skipping (exists): video10.md
+21:16:24  INFO          ⏭  Skipping (exists): video11.md
+21:16:24  INFO          ⏭  Skipping (exists): video12.md
+21:16:24  INFO          ⏭  Skipping (exists): video2.md
+21:16:24  INFO          ⏭  Skipping (exists): video3.md
+21:16:24  INFO          ⏭  Skipping (exists): video4.md
+21:16:24  INFO          ⏭  Skipping (exists): video5.md
+21:16:24  INFO          ⏭  Skipping (exists): video6.md
+21:16:24  INFO          ⏭  Skipping (exists): video7.md
+21:16:24  INFO          ⏭  Skipping (exists): video8.md
+21:16:24  INFO          ⏭  Skipping (exists): video9.md
+21:16:24  INFO      Stage 3 complete. 12 files processed.
+
+21:16:24  INFO      ────────────────────────────────────────────────────────────
+21:16:24  INFO        STAGE 4 — English Summary → Training Diary (~100 words)
+21:16:24  INFO      ────────────────────────────────────────────────────────────
+21:16:24  INFO          ⏭  Skipping (exists): video1.md
+21:16:24  INFO          ⏭  Skipping (exists): video10.md
+21:16:24  INFO          ⏭  Skipping (exists): video11.md
+21:16:24  INFO          ⏭  Skipping (exists): video12.md
+21:16:24  INFO          ⏭  Skipping (exists): video2.md
+21:16:24  INFO          ⏭  Skipping (exists): video3.md
+21:16:24  INFO          ⏭  Skipping (exists): video4.md
+21:16:24  INFO          ⏭  Skipping (exists): video5.md
+21:16:24  INFO          ⏭  Skipping (exists): video6.md
+21:16:24  INFO          ⏭  Skipping (exists): video7.md
+21:16:24  INFO          ⏭  Skipping (exists): video8.md
+21:16:24  INFO          ⏭  Skipping (exists): video9.md
+21:16:24  INFO      Stage 4 complete. 12 files processed.
+
+21:16:24  INFO      ────────────────────────────────────────────────────────────
+21:16:24  INFO        PIPELINE COMPLETE  ⏱  0.0 min
+21:16:24  INFO      ────────────────────────────────────────────────────────────
+21:16:24  INFO      
+  Output file counts:
+21:16:24  INFO          hindi_cleaned         12 .md files
+21:16:24  INFO          hindi_summary         12 .md files
+21:16:24  INFO          english_summary       12 .md files
+21:16:24  INFO          training_diary        12 .md files

@@ -1,0 +1,3 @@
+# Video15 — Training Diary
+
+Today I dove into the fundamentals of Machine Learning, and it was an eye-opening session. The biggest takeaway for me was the shift from traditional rule-based programming to ML, where the algorithm learns the rules itself from data. I now clearly understand the roles of features and labels, and the different types of learning, especially the reward-based system in reinforcement learning. I also learned about the danger of overfitting, where a model just memorizes data instead of generalizing. I feel motivated to follow the roadmap, starting with Python and NumPy, before moving into hands-on practice with Google Colab.
