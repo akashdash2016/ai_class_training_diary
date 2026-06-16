@@ -1,0 +1,3 @@
+# Video18 — Training Diary
+
+Today I dove deep into Prompt and Context Engineering, and it is a game changer. I learned that moving beyond simple commands to Role Prompting and Chain of Thought reasoning drastically improves AI accuracy. The most important concept for me was Retrieval Augmented Generation (RAG), which effectively eliminates hallucinations by grounding the model in specific, external data. I also experimented with JSON prompting to build a PDF merger app, realizing how structured inputs streamline coding. It is exciting to see how orchestrating multiple agents can automate complex workflows. I feel much more confident in guiding LLMs to get precise, professional results.

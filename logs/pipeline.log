@@ -413,3 +413,135 @@
 21:16:24  INFO          hindi_summary         12 .md files
 21:16:24  INFO          english_summary       12 .md files
 21:16:24  INFO          training_diary        12 .md files
+19:13:21  INFO      ────────────────────────────────────────────────────────────
+19:13:21  INFO        AI TRAINING DIARY PIPELINE — START
+19:13:21  INFO      ────────────────────────────────────────────────────────────
+19:13:21  INFO        Provider : ollama  |  Model: gemma4:31b-cloud
+19:13:21  INFO        Skip existing: True
+19:13:21  INFO        Found 15 SRT files in /Users/akashdash/Code/Projects/ai_training_diary/captions/raw_transcripts
+19:13:21  INFO      
+  Loading AI provider: ollama…
+19:13:21  INFO        Provider ready.
+
+19:13:21  INFO      ────────────────────────────────────────────────────────────
+19:13:21  INFO        STAGE 1 — SRT → Hindi Cleaned Markdown
+19:13:21  INFO      ────────────────────────────────────────────────────────────
+19:13:21  INFO          ⏭  Skipping (exists): video1.md
+19:13:21  INFO          ⏭  Skipping (exists): video10.md
+19:13:21  INFO          ⏭  Skipping (exists): video11.md
+19:13:21  INFO          ⏭  Skipping (exists): video12.md
+19:13:21  INFO          ⏭  Skipping (exists): video13.md
+19:13:21  INFO          ⏭  Skipping (exists): video14.md
+19:13:21  INFO          ⏭  Skipping (exists): video15.md
+19:13:21  INFO          ⏭  Skipping (exists): video2.md
+19:13:21  INFO          ⏭  Skipping (exists): video3.md
+19:13:21  INFO          ⏭  Skipping (exists): video4.md
+19:13:21  INFO          ⏭  Skipping (exists): video5.md
+19:13:21  INFO          ⏭  Skipping (exists): video6.md
+19:13:21  INFO          ⏭  Skipping (exists): video7.md
+19:13:21  INFO          ⏭  Skipping (exists): video8.md
+19:13:21  INFO          ⏭  Skipping (exists): video9.md
+19:13:21  INFO      Stage 1 complete. 15 files processed.
+
+19:13:21  INFO      ────────────────────────────────────────────────────────────
+19:13:21  INFO        STAGE 2 — Hindi Cleaned → Hindi Summary (~800 words)
+19:13:21  INFO      ────────────────────────────────────────────────────────────
+19:13:21  INFO          ⏭  Skipping (exists): video1.md
+19:13:21  INFO          ⏭  Skipping (exists): video10.md
+19:13:21  INFO          ⏭  Skipping (exists): video11.md
+19:13:21  INFO          ⏭  Skipping (exists): video12.md
+19:13:21  INFO          ⏭  Skipping (exists): video13.md
+19:13:21  INFO          ⏭  Skipping (exists): video14.md
+19:13:21  INFO          ⏭  Skipping (exists): video15.md
+19:13:21  INFO          ⏭  Skipping (exists): video2.md
+19:13:21  INFO          ⏭  Skipping (exists): video3.md
+19:13:21  INFO          ⏭  Skipping (exists): video4.md
+19:13:21  INFO          ⏭  Skipping (exists): video5.md
+19:13:21  INFO          ⏭  Skipping (exists): video6.md
+19:13:21  INFO          ⏭  Skipping (exists): video7.md
+19:13:21  INFO          ⏭  Skipping (exists): video8.md
+19:13:21  INFO          ⏭  Skipping (exists): video9.md
+19:13:21  INFO      Stage 2 complete. 15 files processed.
+
+19:13:21  INFO      ────────────────────────────────────────────────────────────
+19:13:21  INFO        STAGE 3 — Hindi Summary → English Summary (~800 words)
+19:13:21  INFO      ────────────────────────────────────────────────────────────
+19:13:21  INFO          ⏭  Skipping (exists): video1.md
+19:13:21  INFO          ⏭  Skipping (exists): video10.md
+19:13:21  INFO          ⏭  Skipping (exists): video11.md
+19:13:21  INFO          ⏭  Skipping (exists): video12.md
+19:13:21  INFO          ⏭  Skipping (exists): video13.md
+19:13:21  INFO          ⏭  Skipping (exists): video14.md
+19:13:21  INFO          ⏭  Skipping (exists): video15.md
+19:13:21  INFO          ⏭  Skipping (exists): video2.md
+19:13:21  INFO          ⏭  Skipping (exists): video3.md
+19:13:21  INFO          ⏭  Skipping (exists): video4.md
+19:13:21  INFO          ⏭  Skipping (exists): video5.md
+19:13:21  INFO          ⏭  Skipping (exists): video6.md
+19:13:21  INFO          ⏭  Skipping (exists): video7.md
+19:13:21  INFO          ⏭  Skipping (exists): video8.md
+19:13:21  INFO          ⏭  Skipping (exists): video9.md
+19:13:21  INFO      Stage 3 complete. 15 files processed.
+
+19:13:21  INFO      ────────────────────────────────────────────────────────────
+19:13:21  INFO        STAGE 4 — English Summary → Training Diary (~100 words)
+19:13:21  INFO      ────────────────────────────────────────────────────────────
+19:13:21  INFO          ⏭  Skipping (exists): video1.md
+19:13:21  INFO          ⏭  Skipping (exists): video10.md
+19:13:21  INFO          ⏭  Skipping (exists): video11.md
+19:13:21  INFO          ⏭  Skipping (exists): video12.md
+19:13:21  INFO          ⏭  Skipping (exists): video13.md
+19:13:21  INFO          ⏭  Skipping (exists): video14.md
+19:13:21  INFO          ⏭  Skipping (exists): video15.md
+19:13:21  INFO          ⏭  Skipping (exists): video2.md
+19:13:21  INFO          ⏭  Skipping (exists): video3.md
+19:13:21  INFO          ⏭  Skipping (exists): video4.md
+19:13:21  INFO          ⏭  Skipping (exists): video5.md
+19:13:21  INFO          ⏭  Skipping (exists): video6.md
+19:13:21  INFO          ⏭  Skipping (exists): video7.md
+19:13:21  INFO          ⏭  Skipping (exists): video8.md
+19:13:21  INFO          ⏭  Skipping (exists): video9.md
+19:13:21  INFO      Stage 4 complete. 15 files processed.
+
+19:13:21  INFO      ────────────────────────────────────────────────────────────
+19:13:21  INFO        PIPELINE COMPLETE  ⏱  0.0 min
+19:13:21  INFO      ────────────────────────────────────────────────────────────
+19:13:21  INFO      
+  Output file counts:
+19:13:21  INFO          hindi_cleaned         15 .md files
+19:13:21  INFO          hindi_summary         15 .md files
+19:13:21  INFO          english_summary       15 .md files
+19:13:21  INFO          training_diary        15 .md files
+19:32:10  INFO      ────────────────────────────────────────────────────────────
+19:32:10  INFO        AI TRAINING DIARY PIPELINE — START
+19:32:10  INFO      ────────────────────────────────────────────────────────────
+19:32:10  INFO        Provider : ollama  |  Model: gemma4:31b-cloud
+19:32:10  INFO        Skip existing: True
+19:32:10  INFO        YouTube mode: https://www.youtube.com/watch?v= la_test_id_123
+19:32:10  ERROR     YouTube extraction failed: Could not parse video id from URL: https://www.youtube.com/watch?v= la_test_id_123
+19:32:38  INFO      ────────────────────────────────────────────────────────────
+19:32:38  INFO        AI TRAINING DIARY PIPELINE — START
+19:32:38  INFO      ────────────────────────────────────────────────────────────
+19:32:38  INFO        Provider : ollama  |  Model: gemma4:31b-cloud
+19:32:38  INFO        Skip existing: True
+19:32:38  INFO        YouTube mode: https://www.youtube.com/watch?v=S9VfP6iOayM
+19:32:38  ERROR     YouTube extraction failed: Could not list transcripts for video S9VfP6iOayM: type object 'YouTubeTranscriptApi' has no attribute 'list_transcripts'
+19:33:42  INFO      ────────────────────────────────────────────────────────────
+19:33:42  INFO        AI TRAINING DIARY PIPELINE — START
+19:33:42  INFO      ────────────────────────────────────────────────────────────
+19:33:42  INFO        Provider : ollama  |  Model: gemma4:31b-cloud
+19:33:42  INFO        Skip existing: True
+19:33:42  INFO        YouTube mode: https://www.youtube.com/watch?v=S9VfP6iOayM
+19:33:43  ERROR     YouTube extraction failed: Could not list transcripts for video S9VfP6iOayM: 
+Could not retrieve a transcript for the video https://www.youtube.com/watch?v=S9VfP6iOayM! This is most likely caused by:
+
+The video is no longer available
+
+If you are sure that the described cause is not responsible for this error and that a transcript should be retrievable, please create an issue at https://github.com/jdepoix/youtube-transcript-api/issues. Please add which version of youtube_transcript_api you are using and provide the information needed to replicate the error. Also make sure that there are no open issues which already describe your problem!
+19:34:00  INFO      ────────────────────────────────────────────────────────────
+19:34:00  INFO        AI TRAINING DIARY PIPELINE — START
+19:34:00  INFO      ────────────────────────────────────────────────────────────
+19:34:00  INFO        Provider : ollama  |  Model: gemma4:31b-cloud
+19:34:00  INFO        Skip existing: True
+19:34:00  INFO        YouTube mode: https://www.youtube.com/watch?v=dQw4w9WgXcQ
+19:34:02  ERROR     YouTube extraction failed: EOF when reading a line

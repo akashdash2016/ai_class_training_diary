@@ -1,0 +1,3 @@
+# Video17 — Training Diary
+
+Today I built an automated Python pipeline to transform raw video transcripts into concise training diaries. The most important concept I mastered was token optimization through a summarize-then-translate strategy. By condensing Hindi text before translating it into English, I drastically reduced API costs and latency. I also learned a hard lesson about model scaling; switching from local Llama models to cloud-based Gemma 4 eliminated hallucinations and system crashes. Seeing my code orchestrate everything from Regex cleaning to final distillation was incredibly rewarding. It is amazing how a modular architecture can turn hours of manual note-taking into minutes of automation.

@@ -22,6 +22,8 @@ from config.settings import (
 )
 from pipeline.ai_provider import get_provider
 from pipeline.srt_cleaner import srt_to_markdown
+from pipeline.youtube_service import YouTubeService
+from pipeline.utils import get_next_video_number
 from pipeline.stages import (
     hindi_cleaned_to_summary,
     hindi_summary_to_english,
@@ -45,31 +47,23 @@ logger = logging.getLogger("GUI_Pipeline")
 # Logic Components
 # ──────────────────────────────────────────────────────────────────
 
-def get_next_video_number() -> int:
-    """Finds the highest video number in RAW_TRANSCRIPTS and returns next."""
-    if not RAW_TRANSCRIPTS.exists():
-        RAW_TRANSCRIPTS.mkdir(parents=True, exist_ok=True)
-        return 1
-
-    files = RAW_TRANSCRIPTS.glob("*.srt")
-    numbers = []
-    for f in files:
-        match = re.search(r"video(\d+)", f.name, re.IGNORECASE)
-        if match:
-            numbers.append(int(match.group(1)))
-
-    return max(numbers) + 1 if numbers else 1
+from pipeline.utils import get_next_video_number
 
 def process_single_file(input_path: Path, provider, update_callback):
     """Orchestrates the 4-stage pipeline for a single file."""
     try:
         # 1. Auto-Naming & Setup
-        next_num = get_next_video_number()
-        target_filename = f"video{next_num}.srt"
-        target_path = RAW_TRANSCRIPTS / target_filename
+        # If the file is already named 'videoN.srt', use it as is. Otherwise, rename it.
+        if re.search(r"^video\d+\.srt$", input_path.name, re.IGNORECASE):
+            target_path = input_path
+            target_filename = input_path.name
+        else:
+            next_num = get_next_video_number()
+            target_filename = f"video{next_num}.srt"
+            target_path = RAW_TRANSCRIPTS / target_filename
 
-        update_callback(f"🚀 Preparing: {input_path.name} → {target_filename}")
-        shutil.copy(input_path, target_path)
+            update_callback(f"🚀 Preparing: {input_path.name} → {target_filename}")
+            shutil.copy(input_path, target_path)
 
         # Stage 1: SRT -> Cleaned MD
         update_callback("✂️ Stage 1: Cleaning SRT...")
@@ -103,6 +97,40 @@ def process_single_file(input_path: Path, provider, update_callback):
 # GUI Implementation
 # ──────────────────────────────────────────────────────────────────
 
+class TranscriptSelectionDialog(ctk.CTkToplevel):
+    def __init__(self, parent, transcripts):
+        super().__init__(parent)
+        self.title("Select Transcript")
+        self.geometry("500x400")
+        self.result = None
+
+        self.grid_columnconfigure(0, weight=1)
+        self.grid_rowconfigure(1, weight=1)
+
+        self.label = ctk.CTkLabel(self, text="Available transcripts found. Please select one:", font=ctk.CTkFont(size=14))
+        self.label.grid(row=0, column=0, padx=20, pady=(20, 10))
+
+        self.scroll_frame = ctk.CTkScrollableFrame(self)
+        self.scroll_frame.grid(row=1, column=0, padx=20, pady=10, sticky="nsew")
+
+        self.transcript_options = []
+        for i, t in enumerate(transcripts):
+            gen_text = " (Auto-generated)" if t["is_generated"] else ""
+            btn = ctk.CTkButton(
+                self.scroll_frame,
+                text=f"{i}: {t['language']} [{t['code']}]{gen_text}",
+                command=lambda idx=i: self._select(idx)
+            )
+            btn.pack(fill="x", pady=5, padx=10)
+            self.transcript_options.append(btn)
+
+        self.btn_cancel = ctk.CTkButton(self, text="Cancel", command=self.destroy, fg_color="transparent", border_width=1)
+        self.btn_cancel.grid(row=2, column=0, padx=20, pady=20)
+
+    def _select(self, index):
+        self.result = index
+        self.destroy()
+
 class AIPipelineGUI(ctk.CTk):
     def __init__(self):
         super().__init__()
@@ -135,7 +163,25 @@ class AIPipelineGUI(ctk.CTk):
         self.input_frame = ctk.CTkFrame(self)
         self.input_frame.grid(row=1, column=0, padx=20, pady=10, sticky="nsew")
         self.input_frame.grid_columnconfigure(0, weight=1)
-        self.input_frame.grid_rowconfigure(0, weight=1)
+        # We don't set weight=1 for row 0 anymore to prevent it from stretching
+
+        # YouTube URL Input
+        self.yt_label = ctk.CTkLabel(
+            self.input_frame,
+            text="YouTube Video URL:",
+            font=ctk.CTkFont(size=13, weight="bold")
+        )
+        self.yt_label.grid(row=0, column=0, padx=20, pady=(20, 0), sticky="w")
+
+        self.yt_frame = ctk.CTkFrame(self.input_frame, fg_color="transparent")
+        self.yt_frame.grid(row=1, column=0, padx=20, pady=(5, 15), sticky="ew")
+        self.yt_frame.grid_columnconfigure(0, weight=1)
+
+        self.url_entry = ctk.CTkEntry(self.yt_frame, placeholder_text="Enter YouTube URL (e.g. https://www.youtube.com/watch?v=...)")
+        self.url_entry.grid(row=0, column=0, padx=(0, 10), sticky="ew")
+
+        self.btn_fetch = ctk.CTkButton(self.yt_frame, text="Fetch Transcripts", command=self._fetch_transcripts)
+        self.btn_fetch.grid(row=0, column=1)
 
         # Drop Zone
         self.drop_label = ctk.CTkLabel(
@@ -145,7 +191,7 @@ class AIPipelineGUI(ctk.CTk):
             fg_color="#2B2B2B",
             corner_radius=10
         )
-        self.drop_label.grid(row=0, column=0, padx=20, pady=20, sticky="nsew")
+        self.drop_label.grid(row=2, column=0, padx=20, pady=20, sticky="nsew")
 
         # Register DnD
         self.drop_label.drop_target_register(DND_FILES)
@@ -226,6 +272,58 @@ class AIPipelineGUI(ctk.CTk):
         self.result_text.delete("1.0", "end")
         self.result_text.configure(state="disabled")
         self._log("Cleared selected files.")
+
+    def _fetch_transcripts(self):
+        url = self.url_entry.get().strip()
+        if not url:
+            self._log("❌ Please enter a YouTube URL!")
+            return
+
+        self._log(f"🔍 Fetching transcripts for: {url}...")
+        self.btn_fetch.configure(state="disabled")
+
+        def worker():
+            try:
+                service = YouTubeService(RAW_TRANSCRIPTS)
+                transcripts = service.list_transcripts(url)
+                self.after(0, self._show_transcript_dialog, url, transcripts)
+            except Exception as e:
+                self.after(0, lambda: self._log(f"❌ Error: {e}"))
+                self.after(0, lambda: self.btn_fetch.configure(state="normal"))
+
+        threading.Thread(target=worker, daemon=True).start()
+
+    def _show_transcript_dialog(self, url, transcripts):
+        self.btn_fetch.configure(state="normal")
+        if not transcripts:
+            self._log("❌ No transcripts available for this video.")
+            return
+
+        self._log(f"✅ Found {len(transcripts)} transcripts. Opening selection dialog...")
+        dialog = TranscriptSelectionDialog(self, transcripts)
+        self.wait_window(dialog)
+
+        if dialog.result is not None:
+            self._on_transcript_selected(url, dialog.result)
+
+    def _on_transcript_selected(self, url, index):
+        self._log(f"📥 Downloading selected transcript (index {index})...")
+
+        def worker():
+            try:
+                service = YouTubeService(RAW_TRANSCRIPTS)
+                next_num = get_next_video_number()
+                target_filename = f"video{next_num}.srt"
+                target_path = RAW_TRANSCRIPTS / target_filename
+
+                srt_path = service.download_as_srt(url, index, target_path)
+                self.after(0, lambda: self._add_files([str(srt_path)]))
+                self.after(0, lambda: self._log(f"✅ Downloaded to {target_filename}"))
+                self.after(0, self._start_processing)
+            except Exception as e:
+                self.after(0, lambda: self._log(f"❌ Download failed: {e}"))
+
+        threading.Thread(target=worker, daemon=True).start()
 
     def _log(self, message):
         timestamp = datetime.now().strftime("%H:%M:%S")

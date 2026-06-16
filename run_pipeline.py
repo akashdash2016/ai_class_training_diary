@@ -34,6 +34,8 @@ from config.settings import (
 )
 from pipeline.ai_provider import get_provider
 from pipeline.srt_cleaner import process_all_srt, srt_to_markdown
+from pipeline.utils import get_next_video_number
+from pipeline.youtube_service import YouTubeService
 from pipeline.stages import (
     english_summary_to_diary,
     hindi_cleaned_to_summary,
@@ -163,6 +165,7 @@ def run_stage4(
 def main(
     stages_to_run: set[int] | None = None,
     single_file: str | None = None,
+    youtube_url: str | None = None,
     skip: bool = SKIP_EXISTING,
 ) -> None:
 
@@ -178,6 +181,30 @@ def main(
             sys.exit(1)
         srt_files = [srt_path]
         log.info(f"  Single-file mode: {single_file}")
+    elif youtube_url:
+        log.info(f"  YouTube mode: {youtube_url}")
+        try:
+            service = YouTubeService(RAW_TRANSCRIPTS)
+            transcripts = service.list_transcripts(youtube_url)
+
+            print("\nAvailable transcripts:")
+            for i, t in enumerate(transcripts):
+                print(f"  [{i}] {t['language']} [{t['code']}] {'(Auto-generated)' if t['is_generated'] else ''}")
+
+            idx = input("\nSelect transcript index (default 0): ").strip()
+            idx = int(idx) if idx.isdigit() else 0
+
+            next_num = get_next_video_number()
+            target_filename = f"video{next_num}.srt"
+            target_path = RAW_TRANSCRIPTS / target_filename
+
+            log.info(f"  Downloading transcript to {target_filename}...")
+            downloaded_path = service.download_as_srt(youtube_url, idx, target_path)
+            srt_files = [downloaded_path]
+            log.info(f"  Successfully downloaded: {downloaded_path.name}")
+        except Exception as e:
+            log.error(f"YouTube extraction failed: {e}")
+            sys.exit(1)
     else:
         srt_files = sorted(RAW_TRANSCRIPTS.glob("*.srt"))
         if not srt_files:
@@ -281,6 +308,11 @@ if __name__ == "__main__":
         help="Process a single SRT file only. E.g. --file video3.srt",
     )
     parser.add_argument(
+        "--url",
+        type=str,
+        help="YouTube URL to extract transcript from",
+    )
+    parser.add_argument(
         "--no-skip",
         action="store_true",
         help="Re-process files even if output already exists.",
@@ -291,5 +323,6 @@ if __name__ == "__main__":
     main(
         stages_to_run=set(args.stage) if args.stage else None,
         single_file=args.file,
+        youtube_url=args.url,
         skip=not args.no_skip,
     )
